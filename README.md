@@ -188,3 +188,7 @@ Input dimension: 3
 
 Hidden dimension: 5
 
+MLP     : 71.4%
+LSTM    : 84.9%
+
+
